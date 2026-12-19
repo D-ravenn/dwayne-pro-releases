@@ -1,0 +1,659 @@
+﻿{
+    "id":  "main-set-mage",
+    "version":  "1.0",
+    "name":  "[Main] Set Mage",
+    "class":  "Mage",
+    "role":  "PvP",
+    "author":  "Dwayne",
+    "pause_vk":  107,
+    "items":  [
+                  {
+                      "enabled":  true,
+                      "name":  "Slide Lauti",
+                      "repeat":  false,
+                      "repeat_ms":  0,
+                      "steps":  [
+                                    {
+                                        "action":  "down",
+                                        "key":  "R",
+                                        "type":  "key",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "key":  "R",
+                                        "type":  "key",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "key":  "2",
+                                        "type":  "key",
+                                        "vk":  50
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "key":  "2",
+                                        "type":  "key",
+                                        "vk":  50
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "key":  "R",
+                                        "type":  "key",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "key":  "R",
+                                        "type":  "key",
+                                        "vk":  82
+                                    }
+                                ],
+                      "trigger_key":  "Space",
+                      "trigger_vk":  32
+                  },
+                  {
+                      "enabled":  true,
+                      "name":  "SLEEP",
+                      "repeat":  false,
+                      "repeat_ms":  0,
+                      "steps":  [
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "F7",
+                                        "type":  "key_down",
+                                        "vk":  118
+                                    },
+                                    {
+                                        "key":  "F7",
+                                        "type":  "key_down",
+                                        "vk":  118
+                                    },
+                                    {
+                                        "key":  "F7",
+                                        "type":  "key_down",
+                                        "vk":  118
+                                    },
+                                    {
+                                        "key":  "F7",
+                                        "type":  "key_down",
+                                        "vk":  118
+                                    },
+                                    {
+                                        "key":  "F7",
+                                        "type":  "key_down",
+                                        "vk":  118
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    }
+                                ],
+                      "trigger_key":  "XButton2 (Mouse5)",
+                      "trigger_vk":  6
+                  },
+                  {
+                      "enabled":  true,
+                      "name":  "LAUTI SUGAMA",
+                      "repeat":  false,
+                      "repeat_ms":  0,
+                      "steps":  [
+                                    {
+                                        "auto_click":  true,
+                                        "type":  "mouse_move",
+                                        "x":  0,
+                                        "y":  0
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "4",
+                                        "type":  "key_down",
+                                        "vk":  52
+                                    },
+                                    {
+                                        "key":  "4",
+                                        "type":  "key_down",
+                                        "vk":  52
+                                    },
+                                    {
+                                        "key":  "4",
+                                        "type":  "key_down",
+                                        "vk":  52
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "ms":  350,
+                                        "type":  "delay"
+                                    },
+                                    {
+                                        "auto_click":  true,
+                                        "type":  "mouse_move",
+                                        "x":  0,
+                                        "y":  0
+                                    },
+                                    {
+                                        "ms":  350,
+                                        "type":  "delay"
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "key":  "5",
+                                        "type":  "key",
+                                        "vk":  53
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "key":  "5",
+                                        "type":  "key",
+                                        "vk":  53
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "key":  "5",
+                                        "type":  "key",
+                                        "vk":  53
+                                    }
+                                ],
+                      "trigger_key":  "MButton",
+                      "trigger_vk":  4
+                  },
+                  {
+                      "enabled":  true,
+                      "name":  "SLIDE AND NABAD",
+                      "repeat":  false,
+                      "repeat_ms":  0,
+                      "steps":  [
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "F2",
+                                        "type":  "key_down",
+                                        "vk":  113
+                                    },
+                                    {
+                                        "key":  "F2",
+                                        "type":  "key_down",
+                                        "vk":  113
+                                    },
+                                    {
+                                        "key":  "F2",
+                                        "type":  "key_down",
+                                        "vk":  113
+                                    },
+                                    {
+                                        "key":  "F2",
+                                        "type":  "key_down",
+                                        "vk":  113
+                                    },
+                                    {
+                                        "key":  "F2",
+                                        "type":  "key_down",
+                                        "vk":  113
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    }
+                                ],
+                      "trigger_key":  "T",
+                      "trigger_vk":  84
+                  },
+                  {
+                      "enabled":  false,
+                      "name":  "Wep on OFF Shield Slot 2",
+                      "repeat":  false,
+                      "repeat_ms":  0,
+                      "steps":  [
+                                    {
+                                        "action":  "down",
+                                        "key":  "I",
+                                        "type":  "key",
+                                        "vk":  73
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "key":  "I",
+                                        "type":  "key",
+                                        "vk":  73
+                                    },
+                                    {
+                                        "auto_click":  true,
+                                        "type":  "mouse_move",
+                                        "x":  1122,
+                                        "y":  117
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "ms":  150,
+                                        "type":  "delay"
+                                    },
+                                    {
+                                        "auto_click":  true,
+                                        "type":  "mouse_move",
+                                        "x":  1163,
+                                        "y":  301
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "ms":  150,
+                                        "type":  "delay"
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "key":  "I",
+                                        "type":  "key",
+                                        "vk":  73
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "key":  "I",
+                                        "type":  "key",
+                                        "vk":  73
+                                    }
+                                ],
+                      "trigger_key":  "Q",
+                      "trigger_vk":  81
+                  },
+                  {
+                      "enabled":  false,
+                      "name":  "Wep on OFF Shield Slot1",
+                      "repeat":  false,
+                      "repeat_ms":  0,
+                      "steps":  [
+                                    {
+                                        "action":  "down",
+                                        "key":  "I",
+                                        "type":  "key",
+                                        "vk":  73
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "key":  "I",
+                                        "type":  "key",
+                                        "vk":  73
+                                    },
+                                    {
+                                        "auto_click":  true,
+                                        "type":  "mouse_move",
+                                        "x":  1257,
+                                        "y":  118
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "ms":  150,
+                                        "type":  "delay"
+                                    },
+                                    {
+                                        "auto_click":  true,
+                                        "type":  "mouse_move",
+                                        "x":  1129,
+                                        "y":  295
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "ms":  150,
+                                        "type":  "delay"
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "key":  "I",
+                                        "type":  "key",
+                                        "vk":  73
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "key":  "I",
+                                        "type":  "key",
+                                        "vk":  73
+                                    }
+                                ],
+                      "trigger_key":  "Tab",
+                      "trigger_vk":  9
+                  }
+              ]
+}

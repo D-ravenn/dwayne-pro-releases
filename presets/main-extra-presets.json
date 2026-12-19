@@ -1,0 +1,129 @@
+﻿{
+    "id":  "main-extra-presets",
+    "version":  "1.0",
+    "name":  "[Main] Extra Presets",
+    "class":  "All",
+    "role":  "Utility",
+    "author":  "Dwayne",
+    "pause_vk":  107,
+    "items":  [
+                  {
+                      "enabled":  true,
+                      "name":  "Jamush \u0026 Ashbata",
+                      "repeat":  false,
+                      "repeat_ms":  0,
+                      "steps":  [
+                                    {
+                                        "auto_click":  true,
+                                        "type":  "mouse_move",
+                                        "x":  1041,
+                                        "y":  480
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "E",
+                                        "type":  "key_down",
+                                        "vk":  69
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "F5",
+                                        "type":  "key_down",
+                                        "vk":  116
+                                    },
+                                    {
+                                        "key":  "F5",
+                                        "type":  "key_down",
+                                        "vk":  116
+                                    },
+                                    {
+                                        "key":  "F5",
+                                        "type":  "key_down",
+                                        "vk":  116
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "ms":  370,
+                                        "type":  "delay"
+                                    },
+                                    {
+                                        "auto_click":  true,
+                                        "type":  "mouse_move",
+                                        "x":  1041,
+                                        "y":  480
+                                    },
+                                    {
+                                        "ms":  370,
+                                        "type":  "delay"
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "button":  "LButton",
+                                        "type":  "mouse_btn",
+                                        "vk":  1
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "key":  "R",
+                                        "type":  "key_down",
+                                        "vk":  82
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "key":  "4",
+                                        "type":  "key",
+                                        "vk":  52
+                                    },
+                                    {
+                                        "action":  "down",
+                                        "key":  "4",
+                                        "type":  "key",
+                                        "vk":  52
+                                    },
+                                    {
+                                        "action":  "up",
+                                        "key":  "4",
+                                        "type":  "key",
+                                        "vk":  52
+                                    }
+                                ],
+                      "trigger_key":  "XButton1 (Mouse4)",
+                      "trigger_vk":  5
+                  }
+              ]
+}

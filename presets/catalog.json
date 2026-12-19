@@ -1,0 +1,286 @@
+﻿{
+    "schema_version":  1,
+    "updated_at":  "2026-12-19T11:24:57Z",
+    "presets":  [
+                    {
+                        "id":  "main-set-banar",
+                        "name":  "[Main] Set Banar",
+                        "class":  "Banar",
+                        "role":  "Farm",
+                        "author":  "Dwayne",
+                        "version":  "1.0",
+                        "description":  "Official Banar farming \u0026 Party Bug combo preset.",
+                        "combo_count":  16,
+                        "file":  "presets/main-set-banar.json",
+                        "combos_preview":  [
+                                               {
+                                                   "name":  "Stam",
+                                                   "trigger":  "1",
+                                                   "steps":  8
+                                               },
+                                               {
+                                                   "name":  "Amada Cass",
+                                                   "trigger":  "2",
+                                                   "steps":  7
+                                               },
+                                               {
+                                                   "name":  "Bizsai",
+                                                   "trigger":  "3",
+                                                   "steps":  7
+                                               },
+                                               {
+                                                   "name":  "Utah \u0026 Badra",
+                                                   "trigger":  "4",
+                                                   "steps":  14
+                                               },
+                                               {
+                                                   "name":  "Slide Bukampaa",
+                                                   "trigger":  "F1",
+                                                   "steps":  11
+                                               },
+                                               {
+                                                   "name":  "Gatana",
+                                                   "trigger":  "F2",
+                                                   "steps":  9
+                                               },
+                                               {
+                                                   "name":  "Slide Nauti",
+                                                   "trigger":  "F3",
+                                                   "steps":  10
+                                               },
+                                               {
+                                                   "name":  "Ruj \u0026 Bukampaa",
+                                                   "trigger":  "F4",
+                                                   "steps":  11
+                                               },
+                                               {
+                                                   "name":  "Buff Savitri \u0026 Arokakin",
+                                                   "trigger":  "F5",
+                                                   "steps":  15
+                                               },
+                                               {
+                                                   "name":  "Stam",
+                                                   "trigger":  "F6",
+                                                   "steps":  9
+                                               },
+                                               {
+                                                   "name":  "Party Bug",
+                                                   "trigger":  "R",
+                                                   "steps":  12
+                                               },
+                                               {
+                                                   "name":  "HP POTS",
+                                                   "trigger":  "V",
+                                                   "steps":  2
+                                               },
+                                               {
+                                                   "name":  "Wep on OFF Shield Slot 2",
+                                                   "trigger":  "Q",
+                                                   "steps":  16
+                                               },
+                                               {
+                                                   "name":  "Wep on OFF Shield Slot1",
+                                                   "trigger":  "Tab",
+                                                   "steps":  16
+                                               },
+                                               {
+                                                   "name":  "Wep on OFF Shield slot 3",
+                                                   "trigger":  "Space",
+                                                   "steps":  16
+                                               },
+                                               {
+                                                   "name":  "Ruj \u0026 Bukampaa",
+                                                   "trigger":  "Mouse4",
+                                                   "steps":  8
+                                               }
+                                           ]
+                    },
+                    {
+                        "id":  "main-set-yuda",
+                        "name":  "[Main] Set Yuda",
+                        "class":  "Yuda",
+                        "role":  "PvP",
+                        "author":  "Dwayne",
+                        "version":  "1.0",
+                        "description":  "Official Yuda fast combo \u0026 Party Bug preset.",
+                        "combo_count":  9,
+                        "file":  "presets/main-set-yuda.json",
+                        "combos_preview":  [
+                                               {
+                                                   "name":  "Spura Asara",
+                                                   "trigger":  "1",
+                                                   "steps":  9
+                                               },
+                                               {
+                                                   "name":  "Prapad",
+                                                   "trigger":  "2",
+                                                   "steps":  9
+                                               },
+                                               {
+                                                   "name":  "Visa Crow",
+                                                   "trigger":  "3",
+                                                   "steps":  9
+                                               },
+                                               {
+                                                   "name":  "Ashbata",
+                                                   "trigger":  "4",
+                                                   "steps":  9
+                                               },
+                                               {
+                                                   "name":  "Party Bug",
+                                                   "trigger":  "R",
+                                                   "steps":  8
+                                               },
+                                               {
+                                                   "name":  "Buff wings \u0026 mantra Shield",
+                                                   "trigger":  "F5",
+                                                   "steps":  15
+                                               },
+                                               {
+                                                   "name":  "Jamush \u0026 Ashbata",
+                                                   "trigger":  "Mouse4",
+                                                   "steps":  20
+                                               },
+                                               {
+                                                   "name":  "Prapad \u0026 Ashbata",
+                                                   "trigger":  "Mouse5",
+                                                   "steps":  21
+                                               },
+                                               {
+                                                   "name":  "Pauba Parya",
+                                                   "trigger":  "Mouse5",
+                                                   "steps":  9
+                                               }
+                                           ]
+                    },
+                    {
+                        "id":  "main-set-mage",
+                        "name":  "[Main] Set Mage",
+                        "class":  "Mage",
+                        "role":  "PvP",
+                        "author":  "Dwayne",
+                        "version":  "1.0",
+                        "description":  "Official Mage PvP \u0026 slide combo preset with Lauti, Sleep, Sugama, and Nabad.",
+                        "combo_count":  6,
+                        "file":  "presets/main-set-mage.json",
+                        "combos_preview":  [
+                                               {
+                                                   "name":  "Slide Lauti",
+                                                   "trigger":  "Space",
+                                                   "steps":  6
+                                               },
+                                               {
+                                                   "name":  "SLEEP",
+                                                   "trigger":  "Mouse5",
+                                                   "steps":  38
+                                               },
+                                               {
+                                                   "name":  "LAUTI SUGAMA",
+                                                   "trigger":  "MButton",
+                                                   "steps":  20
+                                               },
+                                               {
+                                                   "name":  "SLIDE AND NABAD",
+                                                   "trigger":  "T",
+                                                   "steps":  14
+                                               },
+                                               {
+                                                   "name":  "Wep on OFF Shield Slot 2",
+                                                   "trigger":  "Q",
+                                                   "steps":  16
+                                               },
+                                               {
+                                                   "name":  "Wep on OFF Shield Slot1",
+                                                   "trigger":  "Tab",
+                                                   "steps":  16
+                                               }
+                                           ]
+                    },
+                    {
+                        "id":  "main-set-druka",
+                        "name":  "[Main] Set Druka",
+                        "class":  "Druka",
+                        "role":  "PvP",
+                        "author":  "Dwayne",
+                        "version":  "1.0",
+                        "description":  "Official Druka PvP combo preset including Party Bug and fast skill chains.",
+                        "combo_count":  11,
+                        "file":  "presets/main-set-druka.json",
+                        "combos_preview":  [
+                                               {
+                                                   "name":  "Vega",
+                                                   "trigger":  "3",
+                                                   "steps":  9
+                                               },
+                                               {
+                                                   "name":  "Divanda",
+                                                   "trigger":  "4",
+                                                   "steps":  9
+                                               },
+                                               {
+                                                   "name":  "Bliend",
+                                                   "trigger":  "2",
+                                                   "steps":  18
+                                               },
+                                               {
+                                                   "name":  "Slide Hide",
+                                                   "trigger":  "F6",
+                                                   "steps":  19
+                                               },
+                                               {
+                                                   "name":  "Agupta",
+                                                   "trigger":  "5",
+                                                   "steps":  10
+                                               },
+                                               {
+                                                   "name":  "Akila",
+                                                   "trigger":  "6",
+                                                   "steps":  10
+                                               },
+                                               {
+                                                   "name":  "Party Bug",
+                                                   "trigger":  "Space",
+                                                   "steps":  7
+                                               },
+                                               {
+                                                   "name":  "Slide \u0026 Sanuta",
+                                                   "trigger":  "F5",
+                                                   "steps":  17
+                                               },
+                                               {
+                                                   "name":  "Hide - Vega - Divanda - Akila",
+                                                   "trigger":  "T",
+                                                   "steps":  44
+                                               },
+                                               {
+                                                   "name":  "Hide - Blind - Vega - Divanda - Akila",
+                                                   "trigger":  "Mouse4",
+                                                   "steps":  62
+                                               },
+                                               {
+                                                   "name":  "Blind - Vega - Divanda - Agupta",
+                                                   "trigger":  "MButton",
+                                                   "steps":  47
+                                               }
+                                           ]
+                    },
+                    {
+                        "id":  "main-extra-presets",
+                        "name":  "[Main] Extra Presets",
+                        "class":  "All",
+                        "role":  "Utility",
+                        "author":  "Dwayne",
+                        "version":  "1.0",
+                        "description":  "Extra utility macros and bonus presets for all classes.",
+                        "combo_count":  1,
+                        "file":  "presets/main-extra-presets.json",
+                        "combos_preview":  [
+                                               {
+                                                   "name":  "Jamush \u0026 Ashbata",
+                                                   "trigger":  "Mouse4",
+                                                   "steps":  20
+                                               }
+                                           ]
+                    }
+                ]
+}
